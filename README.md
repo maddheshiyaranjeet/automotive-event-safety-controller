@@ -4,7 +4,7 @@ An event-driven embedded safety controller implementing non-blocking state machi
 
 # Event-Driven Automotive Safety Protection Kernel
 
-An automotive-grade **event-driven safety protection controller** for the **ESP32**, built using a **fully non-blocking architecture**. The system continuously monitors battery cell voltage, detects abnormal operating conditions, and safely controls relay protection, audible alarms, LED indicators, and LCD status messages—all without using `delay()` in the runtime logic.
+An automotive-grade **event-driven safety protection controller** for the **ESP32**, built using a **fully non-blocking architecture**. The system continuously monitors battery cell voltage, detects abnormal operating conditions, and safely controls relay protection, audible alarms, LED indicators, and LCD status messages—all without using `delay()` in the runtime logic. 
 
 This project demonstrates embedded software design using **finite state machines (FSMs)**, **millis()-based scheduling**, and **event-driven programming**, making it suitable as a portfolio project for automotive and embedded systems engineering.
 
